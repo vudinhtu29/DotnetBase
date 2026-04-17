@@ -1,0 +1,150 @@
+[
+  {
+    "ContainingType": "MISA.WEB26.API.Controllers.BaseController\u00601[[MISA.WEB26.Common.Model.Employee, MISA.WEB26.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAll",
+    "RelativePath": "api/v1/Employee",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.WEB26.API.Controllers.BaseController\u00601[[MISA.WEB26.Common.Model.Employee, MISA.WEB26.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Insert",
+    "RelativePath": "api/v1/Employee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "baseModel",
+        "Type": "MISA.WEB26.Common.Model.Employee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.WEB26.API.Controllers.BaseController\u00601[[MISA.WEB26.Common.Model.Employee, MISA.WEB26.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Update",
+    "RelativePath": "api/v1/Employee",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "baseModel",
+        "Type": "MISA.WEB26.Common.Model.Employee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.WEB26.API.Controllers.BaseController\u00601[[MISA.WEB26.Common.Model.Employee, MISA.WEB26.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/v1/Employee/{employeeId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.WEB26.API.Controllers.BaseController\u00601[[MISA.WEB26.Common.Model.Employee, MISA.WEB26.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetFilterPaging",
+    "RelativePath": "api/v1/Employee/filter-paging",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MISA.WEB26.Common.Model.FilterPagingRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.WEB26.API.Controllers.BaseController\u00601[[MISA.WEB26.Common.Model.Employee, MISA.WEB26.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "DeleteMultiple",
+    "RelativePath": "api/v1/Employee/multiple",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ids",
+        "Type": "System.Collections.Generic.List\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.WEB26.API.Controllers.BaseController\u00601[[MISA.WEB26.Common.Model.Employee, MISA.WEB26.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetPaging",
+    "RelativePath": "api/v1/Employee/paging",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Keyword",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.WEB26.API.Controllers.BaseController\u00601[[MISA.WEB26.Common.Model.Employee, MISA.WEB26.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "SaveMultipleData",
+    "RelativePath": "api/v1/Employee/SaveMultipleData",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "baseModel",
+        "Type": "System.Collections.Generic.List\u00601[[MISA.WEB26.Common.Model.Employee, MISA.WEB26.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.WEB26.API.Controllers.BaseController\u00601[[MISA.WEB26.Common.Model.Employee, MISA.WEB26.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "SearchByEmployeeCode",
+    "RelativePath": "api/v1/Employee/Search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "keyword",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

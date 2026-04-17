@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MISA.WEB26.API.props" />
+</Project>

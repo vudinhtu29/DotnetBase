@@ -1,0 +1,17 @@
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\bin\Debug\net8.0\MISA.WEB26.BL.deps.json
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\bin\Debug\net8.0\MISA.WEB26.BL.dll
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\bin\Debug\net8.0\MISA.WEB26.BL.pdb
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\bin\Debug\net8.0\MISA.WEB26.Common.dll
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\bin\Debug\net8.0\MISA.WEB26.DL.dll
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\bin\Debug\net8.0\MISA.WEB26.Common.pdb
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\bin\Debug\net8.0\MISA.WEB26.DL.pdb
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\obj\Debug\net8.0\MISA.WEB26.BL.csproj.AssemblyReference.cache
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\obj\Debug\net8.0\MISA.WEB26.BL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\obj\Debug\net8.0\MISA.WEB26.BL.AssemblyInfoInputs.cache
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\obj\Debug\net8.0\MISA.WEB26.BL.AssemblyInfo.cs
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\obj\Debug\net8.0\MISA.WEB26.BL.csproj.CoreCompileInputs.cache
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\obj\Debug\net8.0\MISA.WEB.E3CCB0B6.Up2Date
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\obj\Debug\net8.0\MISA.WEB26.BL.dll
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\obj\Debug\net8.0\refint\MISA.WEB26.BL.dll
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\obj\Debug\net8.0\MISA.WEB26.BL.pdb
+D:\Misa06\MISA.WEB26.API\MISA.WEB26.BL\obj\Debug\net8.0\ref\MISA.WEB26.BL.dll

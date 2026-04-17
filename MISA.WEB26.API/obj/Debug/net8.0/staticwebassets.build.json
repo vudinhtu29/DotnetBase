@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "sI6BQrhfSwnFfA9mdt7Oll6JcAdi7MB52AXbGfKnyOU=",
+  "Source": "MISA.WEB26.API",
+  "BasePath": "_content/MISA.WEB26.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
